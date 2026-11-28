@@ -63,7 +63,7 @@
 
 /* Use edge-to-edge thumbnails; the earlier refresh added gray frames on phones. */
 .home-page .work .media{border:0!important;border-radius:0!important;background:#fff!important;box-shadow:none!important}
-.home-page .work#hemp-lime .media,.home-page .work#hemp-lime-review .media{height:auto!important;max-height:none!important;aspect-ratio:4/3!important;background:#fff!important}
+.home-page .work#hemp-lime .media,.home-page .work#hemp-lime-review .media{height:auto!important;max-height:none!important;aspect-ratio:16/9!important;background:#fff!important}
 .home-page .work#hemp-lime .media img,.home-page .work#hemp-lime-review .media img{object-fit:contain!important}
 .home-page .section{margin-top:31px}
 .home-page .work{padding:19px 0 21px}
