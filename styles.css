@@ -239,3 +239,16 @@ body.agenda-page .agenda-footer{margin-top:0;border-top:1px solid var(--line);pa
 @media(max-width:900px){.fishing-stories{grid-template-columns:minmax(0,1fr);gap:24px}}
 @media(max-width:760px){.topnav{grid-template-columns:repeat(3,minmax(0,1fr))}.fishing-story img{flex-basis:155px;width:155px;height:207px}}
 @media(max-width:420px){.fishing-story{gap:12px}.fishing-story img{flex-basis:120px;width:120px;height:160px}.fishing-story h3{font-size:.96rem}}
+
+
+/* Keep the PolyBrick portrait legible in the landscape research list. */
+.work#polybrick-4 .polybrick-media{aspect-ratio:4/3;}
+.work#polybrick-4 .polybrick-media img{object-fit:cover;object-position:center 50%;}
+
+/* Architecture portfolio: keep the same image-left, text-right project rows,
+   then show source boards and detail images at full width without cropping. */
+.work .media.portfolio-board img{object-fit:contain;background:#f5f6f6}
+.portfolio-gallery{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:2px}
+.portfolio-gallery a{display:flex;align-items:center;justify-content:center;min-width:0;aspect-ratio:16/10;overflow:hidden;background:#f5f6f6}
+.portfolio-gallery img{display:block;width:100%;height:100%;object-fit:contain}
+@media(max-width:760px){.portfolio-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:2px}.portfolio-gallery a{aspect-ratio:4/3}}
