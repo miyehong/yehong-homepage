@@ -8,7 +8,7 @@ The layout and styles are adapted directly from the source files in [Scaffolder6
 
 This repository is configured to publish from the `main` branch at the repository root. The project URL is:
 
-`https://shuofeng666.github.io/yehong-homepage/`
+`https://miyehong.github.io/yehong-homepage/`
 
 ## Content and image sources
 
