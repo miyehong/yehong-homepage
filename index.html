@@ -13,7 +13,7 @@
 <meta name="twitter:card" content="summary">
 
 <title>Yehong Mi | Architecture &amp; Building Materials</title>
-<link rel="stylesheet" href="styles.css?v=20261128b">
+<link rel="stylesheet" href="styles.css?v=20261128c">
 <style>
 /* A single accessible filter control keeps the publication list compact. */
 #research .filter-panel{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;margin:8px 0 3px;padding:10px 12px;background:#fafafa;border:1px solid #eceeee;border-radius:3px}
@@ -92,7 +92,7 @@
 </style>
 <link rel="stylesheet" href="homepage-refresh.css">
 <link rel="stylesheet" href="compact-lab.css">
-<link rel="stylesheet" href="academic-home.css?v=20261128b">
+<link rel="stylesheet" href="academic-home.css?v=20261128c">
 <body class="home-page">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="wrap topbar"><a class="brand" href="#top">Yehong Mi.</a><button class="mobile-menu-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false"><span>Menu</span><span class="menu-lines" aria-hidden="true"><i></i><i></i></span></button><nav class="topnav" id="primary-navigation" aria-label="Main navigation"><a href="#about">About</a><a href="#news">News</a><a href="#research">Research</a><a href="#portfolio">Architecture</a><a href="#teaching">Teaching</a><a class="cv-nav" href="files/Yehong-Mi-CV.pdf" target="_blank" rel="noopener noreferrer">CV ↗</a><a href="#contact">Contact</a></nav></div></header>
@@ -123,10 +123,13 @@
 </section>
 <section class="section" id="news"><div class="section-header"><h2>News</h2><p>Updates &amp; milestones</p></div><ul class="news">
 <li><time datetime="2026">2026</time><p>The PolyBrick 4.0 research was published in <em>3D Printing and Additive Manufacturing</em>. <a href="https://journals.sagepub.com/doi/10.1177/23297662261505123">Read the article ↗</a></p></li>
-<li><time datetime="2025">2025</time><p>Published a systematic literature review on hemp–lime composites in <em>Journal of Materials Science: Materials in Engineering</em>. <a href="https://doi.org/10.1186/s40712-025-00334-4">Read the article ↗</a></p></li>
 <li><time datetime="2026">2026</time><p>Received the <strong>CASE Seed Grant</strong> from the Center for Architecture Science and Ecology, Rensselaer Polytechnic Institute ($25,000).</p></li>
 <li><time datetime="2025">2025–2026</time><p>Awarded the <strong>Rensselaer HASS Fellowship</strong>, with full tuition remission and a 12-month stipend, for research on the thermal performance of bio-based building materials.</p></li>
+<li><time datetime="2025">2025</time><p>Published a systematic literature review on hemp–lime composites in <em>Journal of Materials Science: Materials in Engineering</em>. <a href="https://doi.org/10.1186/s40712-025-00334-4">Read the article ↗</a></p></li>
+<li><time datetime="2023">2023</time><p>Graduated from Cornell University with an M.S. in Matter Design Computation, advised by Prof. Jenny Sabin.</p></li>
 <li><time datetime="2021">2021–2023</time><p>Awarded the <strong>Matter Design Computation Scholarship</strong> at Cornell University ($40,000).</p></li>
+<li><time datetime="2021">2021</time><p>Admitted to Cornell University’s Matter Design Computation program and joined the Sabin Lab, working with Prof. Jenny Sabin.</p></li>
+<li><time datetime="2021">2021</time><p>Earned a Master of Architecture II (M.Arch II) from the Southern California Institute of Architecture (SCI-Arc).</p></li>
 <li><time datetime="2020">2020</time><p>Received an <strong>Honorable Mention</strong> in the Jurassic Camp House Competition.</p></li>
 </ul></section>
 <section class="section" id="research"><div class="section-header"><h2>Research</h2></div>
@@ -189,6 +192,12 @@
 <footer class="footer"><div class="wrap"><span>Yehong Mi · Architectural Sciences, RPI</span><span><a href="#top">Back to top ↑</a></span></div></footer>
 <script>
 (function(){
+const sections=[...document.querySelectorAll("main section[id]")];
+const sectionLinks=[...document.querySelectorAll(".topnav a[href^="#"]")];
+if("IntersectionObserver" in window&&sections.length&&sectionLinks.length){
+ const observer=new IntersectionObserver(entries=>{const visible=entries.filter(entry=>entry.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio)[0];if(!visible)return;sectionLinks.forEach(link=>{if(link.hash==="#"+visible.target.id)link.setAttribute("aria-current","location");else link.removeAttribute("aria-current")})},{rootMargin:"-18% 0px -66% 0px",threshold:[0,.15,.4]});
+ sections.forEach(section=>observer.observe(section));
+}
 const button=document.querySelector(".mobile-menu-toggle");
 const header=document.querySelector(".site-header");
 if(button&&header){button.addEventListener("click",()=>{const open=button.getAttribute("aria-expanded")==="true";button.setAttribute("aria-expanded",String(!open));header.classList.toggle("menu-open",!open)});

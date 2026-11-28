@@ -10,7 +10,7 @@
   padding-bottom:30px;
   margin-bottom:30px;
 }
-.home-page .profile .portrait { width:200px;height:200px;border-radius:8px; }
+.home-page .profile .portrait { width:218px;height:218px;border-radius:8px; }
 .home-page .profile h2 { font-size:2rem;letter-spacing:-.025em; }
 .home-page .profile .profile-links { display:flex;flex-wrap:wrap;gap:0 18px; }
 .home-page .profile-links a { min-height:40px;padding:6px 0;border:0;background:none;text-align:left; }
@@ -43,8 +43,8 @@
 @media(max-width:760px) {
   .home-page .wrap { width:calc(100% - 36px); }
   .home-page .layout { padding-top:26px; }
-  .home-page .profile { grid-template-columns:88px minmax(0,1fr);grid-template-areas:"portrait identity" "interests interests" "links links";column-gap:18px;padding-bottom:22px;margin-bottom:24px; }
-  .home-page .profile .portrait { width:88px;height:88px;border-radius:6px; }
+  .home-page .profile { grid-template-columns:96px minmax(0,1fr);grid-template-areas:"portrait identity" "interests interests" "links links";column-gap:18px;padding-bottom:22px;margin-bottom:24px; }
+  .home-page .profile .portrait { width:96px;height:96px;border-radius:6px; }
   .home-page .profile-identity h2 { white-space:normal;font-size:clamp(1.35rem,5.2vw,1.75rem); }
   .home-page .profile .profile-links { gap:0 17px;margin-top:8px; }
   .home-page .profile-links a { font-size:.79rem;min-height:44px; }
@@ -72,3 +72,10 @@
  .home-page .work .media{margin-bottom:13px}
  .home-page .section-header{margin-bottom:7px}
 }
+
+/* A small portrait response adds life without changing the page's quiet tone. */
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ .home-page .profile .portrait{transition:transform .2s ease-out,box-shadow .2s ease-out}
+ .home-page .profile .portrait:hover{transform:scale(1.025);box-shadow:0 5px 16px rgba(20,30,35,.11)}
+}
+@media(prefers-reduced-motion:reduce){.home-page .profile .portrait{transition:none}}
