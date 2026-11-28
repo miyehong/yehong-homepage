@@ -1,205 +1,196 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#fcfcfb">
-<meta name="description" content="Yehong (Mia) Mi is a Ph.D. student in Built Ecologies at Rensselaer Polytechnic Institute. Her work connects architecture, sustainable materials, computational design, and passive environmental strategies.">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fcfcfb">
+<meta name="description" content="Yehong (Mia) Mi is a Ph.D. researcher in Built Ecologies at Rensselaer Polytechnic Institute. Her work connects architectural design, sustainable materials, and computational approaches to building performance.">
 <link rel="canonical" href="https://shuofeng666.github.io/yehong-homepage/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Yehong (Mia) Mi | Architecture, Materials & Built Ecologies">
-<meta property="og:description" content="Architecture and material research at the intersection of sustainable building materials, computational design, and passive environmental strategies.">
-<title>Yehong (Mia) Mi | Architecture, Materials &amp; Built Ecologies</title>
+<meta property="og:url" content="https://www.shuofeng.org/">
+<meta property="og:title" content="Yehong Mi | Architecture, Materials &amp; Built Ecologies">
+<meta property="og:description" content="Research on sustainable materials, computational design, and climate-responsive architecture at RPI.">
+<meta property="og:image" content="https://shuofeng666.github.io/yehong-homepage/images/yehong-profile.webp">
+<meta property="og:image:alt" content="Yehong Mi">
+<meta name="twitter:card" content="summary">
+
+<title>Yehong Mi | Architecture, Materials &amp; Built Ecologies</title>
 <link rel="stylesheet" href="styles.css">
+<style>
+/* A single accessible filter control keeps the publication list compact. */
+#research .filter-panel{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;margin:8px 0 3px;padding:10px 12px;background:#fafafa;border:1px solid #eceeee;border-radius:3px}
+#research .filter-panel label{font-size:.88rem;font-weight:650;white-space:nowrap}
+#research .filter-select{min-width:195px;max-width:100%;width:clamp(195px,28vw,295px);min-height:42px;padding:8px 31px 8px 11px;border:1px solid #dce0e1;border-radius:3px;background:#fff;color:var(--ink);font:inherit;font-size:.85rem;cursor:pointer}
+#research .filter-select:hover{border-color:var(--blue)}
+#research .filter-select:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+#research .filter-count{margin:0 0 0 auto;color:var(--muted);font-size:.79rem;white-space:nowrap}
+.work .keywords{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.work .keyword{padding:3px 7px;border:1px solid #e5e8e8;border-radius:2px;background:#f8f9f9;color:var(--muted);font-size:.73rem;font-weight:530;line-height:1.35}
+.work .project-links{gap:3px 18px;margin-top:13px}.work .project-links a{font-weight:600;text-decoration:underline;text-decoration-color:#ddb7bc;text-underline-offset:4px;text-decoration-thickness:1px}.work .project-links a:hover{text-decoration-color:var(--blue)}
+.work[hidden]{display:none!important}.work .unpublished-note{font-size:.9rem;color:var(--muted);margin:6px 0 0}
+.agenda-overview{margin:17px 0 0}.agenda-overview img{display:block;width:100%;height:auto;max-width:100%;background:#fff}
+.profile .name-zh{font-size:.82em;font-weight:500;margin-left:.32em;white-space:nowrap}
+/* Navigation follows the current section; hover and focus remain visible. */
+.topnav a[aria-current="location"]{color:var(--ink);text-decoration:underline;text-decoration-color:var(--blue);text-decoration-thickness:2px;text-underline-offset:7px}
+.topnav a:hover,.profile-links a:hover,.section a:not(.media):hover{text-decoration:underline;text-underline-offset:4px}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ .work a.media img{transition:transform .22s ease-out}
+ .work a.media:hover img,.work a.media:focus-visible img{transform:scale(1.025)}
+}
+@media(prefers-reduced-motion:no-preference){.older-news[open]>.news{animation:news-reveal .2s ease-out both}@keyframes news-reveal{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:translateY(0)}}}
+@media(max-width:760px){#research .filter-panel{gap:7px 10px}#research .filter-panel label{width:100%}#research .filter-select{width:100%;}#research .filter-count{width:100%;margin:0}.work .keyword{font-size:.72rem;padding:4px 7px}.topnav{grid-template-columns:repeat(5,minmax(0,1fr))}.topnav a{font-size:.70rem;padding:0 1px}}
+@media(max-width:360px){.topnav a{font-size:.65rem}}
+.vision-subtitle{margin:7px 0 0;font-size:1.13rem;font-weight:600;line-height:1.4;color:var(--ink)}
+.agenda-intro{margin:16px 0 0;color:var(--muted);font-size:.94rem;line-height:1.6}
+.research-question{margin:14px 0 0;font-size:.94rem;line-height:1.6}
+.research-question strong{font-weight:700}
+/* Research agenda: a monochrome 2 x 3 framework grounded in the A-exam. */
+.agenda-cross{margin:22px 0 10px;max-width:740px}
+.agenda-cross-plot{width:100%}
+.agenda-cross svg{display:block;width:100%;height:auto;background:#fff}
+.agenda-cross .matrix-outline{fill:none;stroke:#373737;stroke-width:1.35}
+.agenda-cross .matrix-line{stroke:#4a4a4a;stroke-width:1.25}
+.agenda-cross .column-label{font:700 19px system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#262626}
+.agenda-cross .space-label{font:700 18px system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#222}
+.agenda-cross .space-caption{font:400 13px system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#8a8a8a}
+.agenda-cross .project-label{font:650 18px system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#151515}
+.agenda-cross .project-dot{fill:#101010}
+.agenda-cross .project-halo{fill:#dedede}
+.agenda-cross .fuzzy-inner-halo{fill:#bdbdbd}
+.agenda-cross .related-ring{fill:none;stroke:#797979;stroke-width:1.8;stroke-dasharray:3.5 3;stroke-linecap:round}
+.agenda-cross .related-label{font:500 13px system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#686868}
+.agenda-cross figcaption{margin:8px 0 0;color:#777;font-size:.77rem;line-height:1.5}
+.agenda-cross .legend-core{display:inline-block;width:9px;height:9px;border-radius:50%;background:#101010;vertical-align:middle;margin:0 5px 0 0}
+.agenda-cross .legend-related{display:inline-block;width:9px;height:9px;border-radius:50%;border:1.6px dashed #797979;vertical-align:middle;margin:0 5px 0 13px}
+.agenda-cross .agenda-cross-mobile{display:none}
+@media(min-width:981px){.intro{display:block}}
+@media(max-width:600px){
+ .agenda-cross{margin:14px 0 5px;max-width:100%}
+ .agenda-cross .agenda-cross-desktop{display:none}
+ .agenda-cross .agenda-cross-mobile{display:block;width:100%;min-width:0;max-width:100%;height:auto}
+ .agenda-cross .agenda-cross-mobile .matrix-outline{stroke-width:1.1}
+ .agenda-cross .agenda-cross-mobile .matrix-line{stroke-width:1.05}
+ .agenda-cross .agenda-cross-mobile .column-label{font-size:14px}
+ .agenda-cross .agenda-cross-mobile .space-label{font-size:12px}
+ .agenda-cross .agenda-cross-mobile .space-caption{font-size:9.5px}
+ .agenda-cross .agenda-cross-mobile .project-label{font-size:12.5px}
+ .agenda-cross .agenda-cross-mobile .related-ring{stroke-width:1.35;stroke-dasharray:2.5 2.5}
+ .agenda-cross .agenda-cross-mobile .related-label{font-size:10.8px}
+ .agenda-cross figcaption{font-size:.68rem}
+}
+
+.aexam-news-gallery{display:flex;align-items:flex-start;gap:12px;margin-top:12px}
+.aexam-news-gallery a{display:block;flex:none;line-height:0}
+.aexam-news-gallery img{display:block;height:136px;width:auto;max-width:min(42vw,220px);object-fit:contain;border-radius:2px}
+@media(max-width:640px){.aexam-news-gallery{gap:10px}.aexam-news-gallery img{height:110px;max-width:42vw}}
+/* Current interests connect the research vision to ongoing directions. */
+.home-page .research-interests{margin-top:28px;padding-top:22px;border-top:1px solid var(--line)}
+.home-page .research-interests h2{font-size:1.2rem;line-height:1.35;letter-spacing:-.015em;margin:0 0 15px}
+.home-page .intro .research-interests p{max-width:85ch;margin:0 0 13px;font-size:.95rem;line-height:1.7}
+.home-page .intro .research-interests p:last-child{margin-bottom:0}
+.home-page .research-interests strong{color:var(--ink);font-weight:650}
+/* Research-direction labels share the existing keyword row and wrap on mobile. */
+.home-page .work .keywords .research-direction{padding:3px 8px;border:1px solid #e8cdd0;border-radius:4px;background:#fbf3f4;color:#8f2632;font-size:.73rem;font-weight:600;line-height:1.4}
+.home-page .work .keywords{align-items:center}
+</style>
 <link rel="stylesheet" href="homepage-refresh.css">
 <link rel="stylesheet" href="compact-lab.css">
 <link rel="stylesheet" href="academic-home.css">
-<style>
-.profile .name-mi{font-size:.73em;font-weight:520;margin-left:.2em;white-space:nowrap;color:var(--muted)}
-.profile-links a{font-weight:600}
-.work .keywords{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
-.work .keyword{padding:3px 7px;border:1px solid #e5e8e8;border-radius:2px;background:#f8f9f9;color:var(--muted);font-size:.73rem;font-weight:530;line-height:1.35}
-.work .project-links{gap:3px 18px;margin-top:13px}
-.work .project-links a{font-weight:600;text-decoration:underline;text-decoration-color:#ddb7bc;text-underline-offset:4px;text-decoration-thickness:1px}
-.work .project-links a:hover{text-decoration-color:var(--blue)}
-.work .contribution{font-size:.82rem;line-height:1.55;margin:8px 0 0;color:var(--muted)}
-.work .contribution strong{font-weight:650;color:var(--ink)}
-.work .media.polybrick-media{background:#050505;overflow:hidden}
-.work .media.polybrick-media img{object-fit:contain;object-position:center;transform:scale(1.28)}
-.work .media.hemp-media img{object-fit:cover;object-position:center}
-.publication-list{list-style:none;margin:0;padding:0}
-.publication-list li{display:grid;grid-template-columns:70px minmax(0,1fr);gap:18px;padding:13px 0;border-bottom:1px solid #f0f1f1}
-.publication-list li:last-child{border-bottom:0}
-.publication-year{font-size:.86rem;font-weight:650;color:var(--muted)}
-.publication-title{font-size:.96rem;line-height:1.5}
-.publication-meta{margin-top:3px;color:var(--muted);font-size:.86rem;line-height:1.5}
-.education-list{list-style:none;margin:0;padding:0}
-.education-list li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;padding:9px 0;border-bottom:1px solid #f0f1f1}
-.education-list li:last-child{border-bottom:0}
-.education-list .degree{font-size:.94rem;font-weight:630}
-.education-list .institution{color:var(--muted);font-size:.9rem}
-.award-note{margin-top:14px;font-size:.92rem;color:var(--body)}
-.project-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:13px 0 4px}\n.project-gallery img{display:block;width:100%;aspect-ratio:1.72;object-fit:cover;border-radius:3px;background:#f3f3f1}\n@media(max-width:760px){.project-gallery{gap:7px}.project-gallery img{aspect-ratio:1.45}}
-@media(max-width:760px){
-  .publication-list li{grid-template-columns:56px minmax(0,1fr);gap:12px}
-  .education-list li{grid-template-columns:105px minmax(0,1fr);gap:12px}
-}
-</style>
-</head>
 <body class="home-page">
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="wrap topbar">
-    <a class="brand" href="#top">Yehong Mi.</a>
-    <button class="mobile-menu-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false">
-      <span>Menu</span><span class="menu-lines" aria-hidden="true"><i></i><i></i></span>
-    </button>
-    <nav class="topnav" id="primary-navigation" aria-label="Main navigation">
-      <a href="#about">About</a><a href="#work">Selected Work</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#contact">Contact</a>
-    </nav>
-  </div>
-</header>
-
+<header class="site-header"><div class="wrap topbar"><a class="brand" href="#top">Yehong Mi.</a><button class="mobile-menu-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false"><span>Menu</span><span class="menu-lines" aria-hidden="true"><i></i><i></i></span></button><nav class="topnav" id="primary-navigation" aria-label="Main navigation"><a href="#about">About</a><a href="#news">News</a><a href="#research">Research</a><a href="#portfolio">Portfolio</a><a href="#publications">Publications</a><a href="#contact">Contact</a></nav></div></header>
 <div class="wrap layout" id="top">
-  <aside class="profile" aria-label="Academic profile">
-    <img class="portrait" src="https://images.squarespace-cdn.com/content/v1/5eb346d5e986d7697947c1b3/eec76eda-d4f7-404a-b52f-7fd97199aad9/PXL_20230428_234737845~3.jpg" alt="Yehong (Mia) Mi at a CASE research site" width="205" height="205">
-    <div class="profile-identity">
-      <h2>Yehong <span class="name-mi">(Mia) Mi</span></h2>
-      <p class="role">Ph.D. Student · Built Ecologies</p>
-      <p class="affiliation">Rensselaer Polytechnic Institute<br>Center for Architecture Science and Ecology</p>
-    </div>
-    <p class="interests">Architecture · Sustainable materials · Computational design · Passive design</p>
-    <div class="profile-links">
-      <a href="https://scholar.google.com/scholar?hl=en&amp;q=Yehong+Mi+Rensselaer" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-      <a href="https://www.case.rpi.edu/people-blog/yehongmi" target="_blank" rel="noopener noreferrer">RPI profile</a>
-      <a href="https://orcid.org/0009-0007-0628-2431" target="_blank" rel="noopener noreferrer">ORCID</a>
-      
-    </div>
-  </aside>
-
-  <main class="main" id="main">
-    <section class="intro" id="about">
-      <div class="vision-hero">
-        <p class="eyebrow">Architecture · Materials · Built Ecologies</p>
-        <h1>Designing with material systems</h1>
-        <p class="vision-subtitle">Sustainable architecture through material research and computational design</p>
-        <p class="lead">My work connects architecture, material science, and computational design. I study how sustainable building materials and passive design strategies can shape building performance, from bio-integrated ceramic components to tunable hemp–lime composites.</p>
-      </div>
-    </section>
-
-    <section class="section" id="work">
-      <div class="section-header"><h2>Selected Work</h2><p>Architectural projects, material systems &amp; design research</p></div>
-      <div class="projects">
-        <article class="work" id="polybrick-4">
-          <a class="media polybrick-media" href="https://journals.sagepub.com/doi/10.1177/23297662261505123" aria-label="PolyBrick 4.0 journal article">
-            <img loading="lazy" decoding="async" src="images/polybrick-4.jpeg" alt="Porous ceramic PolyBrick prototypes developed for air purification" width="1152" height="1536">
-          </a>
-          <div class="work-info">
-            <p class="meta"><span class="tag">Published</span> 3D Printing and Additive Manufacturing · 2026</p>
-            <h3><a href="https://journals.sagepub.com/doi/10.1177/23297662261505123" target="_blank" rel="noopener noreferrer">PolyBrick 4.0: 3D Printed Modular Bricks with Programmable Living Yeast Matter for Formaldehyde Air Purification</a></h3>
-            <p class="desc">A digitally fabricated ceramic–biological system combining computational design, ceramic 3D printing, and living yeast. The project explores porous brick geometries and material surfaces designed to support formaldehyde air purification.</p>
-            <p class="contribution"><strong>Contribution:</strong> Computational design · Material research · Digital fabrication</p>
-            <div class="project-links"><a href="https://journals.sagepub.com/doi/10.1177/23297662261505123" target="_blank" rel="noopener noreferrer">Journal article</a><a href="https://ecommons.cornell.edu/entities/publication/1421924d-5255-417e-b301-878ed65b8e6e" target="_blank" rel="noopener noreferrer">M.S. thesis</a></div>
-          </div>
-        </article>
-
-        <article class="work" id="hemp-lime">
-          <a class="media hemp-media" href="https://www.case.rpi.edu/researchprojects/mia-mi-research" target="_blank" rel="noopener noreferrer" aria-label="Hemp-lime thermal design research at CASE">
-            <img loading="lazy" decoding="async" src="https://images.squarespace-cdn.com/content/v1/5eb346d5e986d7697947c1b3/1771519906574-0OUHQX0RVZ8Q0JQJWJ9F/04.png" alt="Hemp-lime composite research at the Center for Architecture Science and Ecology">
-          </a>
-          <div class="work-info">
-            <p class="meta"><span class="tag progress">Ongoing research</span> 2023–present</p>
-            <h3><a href="https://www.case.rpi.edu/researchprojects/mia-mi-research" target="_blank" rel="noopener noreferrer">Machine Learning–Guided Thermal Design of Hemp–Lime Composites</a></h3>
-            <p class="desc">This work connects hemp–lime formulations to thermal properties and building-level performance. Data-driven optimization explores how material composition can support different passive thermal strategies.</p>
-            <p class="contribution"><strong>Research with:</strong> Arta Yazdanseta · Rensselaer Polytechnic Institute</p>
-            <div class="project-links"><a href="https://www.case.rpi.edu/researchprojects/mia-mi-research" target="_blank" rel="noopener noreferrer">CASE project</a><a href="https://doi.org/10.1186/s40712-025-00334-4" target="_blank" rel="noopener noreferrer">Related review article</a></div>
-          </div>
-        </article>
-
-        <article class="work" id="compression-city">
-          <a class="media" href="https://yehongmimimi.wixsite.com/mistyle/compression-city" target="_blank" rel="noopener noreferrer" aria-label="Compression City project page">
-            <img loading="lazy" decoding="async" src="images/compression-city-01.png" alt="Compression City architectural project rendering">
-          </a>
-          <div class="work-info">
-            <p class="meta"><span class="tag">Academic group project</span> Los Angeles · 2021</p>
-            <h3><a href="https://yehongmimimi.wixsite.com/mistyle/compression-city" target="_blank" rel="noopener noreferrer">Compression City</a></h3>
-            <p class="desc">A proposal to inhabit the void spaces of downtown Los Angeles with a dense, building-scale city. The project uses machine learning and algorithmic massing to translate urban zoning patterns into connected architectural programs.</p>
-            <p class="contribution"><strong>Focus:</strong> Urban density · Computational design · Architectural fabrication</p>\n            <div class="project-gallery" aria-label="Compression City project images"><img loading="lazy" src="images/compression-city-02.png" alt="Zoning maps and machine-learning datasets used to organize the project"><img loading="lazy" src="images/compression-city-03.jpg" alt="3D scans and point-cloud models used in the architectural proposal"></div>
-            <div class="project-links"><a href="https://yehongmimimi.wixsite.com/mistyle/compression-city" target="_blank" rel="noopener noreferrer">Original project page</a></div>
-          </div>
-        </article>
-
-        <article class="work" id="after-image">
-          <a class="media" href="https://yehongmimimi.wixsite.com/mistyle/after-image" target="_blank" rel="noopener noreferrer" aria-label="After Image project page">
-            <img loading="lazy" decoding="async" src="images/after-image-01.jpg" alt="After Image architectural project in Los Angeles Chinatown">
-          </a>
-          <div class="work-info">
-            <p class="meta"><span class="tag">Academic group project</span> Chinatown, Los Angeles · 2019</p>
-            <h3><a href="https://yehongmimimi.wixsite.com/mistyle/after-image" target="_blank" rel="noopener noreferrer">After Image</a></h3>
-            <p class="desc">A scan-based reading of Chinatown that turns site textures, fragmented façades, and differences in resolution into an architectural proposal for co-working and shared space.</p>
-            <p class="contribution"><strong>Focus:</strong> Existing conditions · 3D scanning · Spatial design</p>\n            <div class="project-gallery" aria-label="After Image project images"><img loading="lazy" src="images/after-image-02.jpg" alt="After Image site plan, elevation, and material analysis"><img loading="lazy" src="images/after-image-03.jpg" alt="After Image architectural plan and section studies"><img loading="lazy" src="images/after-image-04.jpg" alt="After Image facade studies and physical model"></div>
-            <div class="project-links"><a href="https://yehongmimimi.wixsite.com/mistyle/after-image" target="_blank" rel="noopener noreferrer">Original project page</a></div>
-          </div>
-        </article>
-      </div>
-      
-    </section>
-
-    <section class="section" id="research">
-      <div class="section-header"><h2>Research Profile</h2><p>Building materials · Climate response · Computational design</p></div>
-      <p>Yehong (Mia) Mi is a Ph.D. student in the Built Ecologies program at Rensselaer Polytechnic Institute. Her research focuses on sustainable building materials and passive design strategies, particularly hemp–lime composites as tunable bio-composites that connect material formulation with building performance.</p>
-      <p class="award-note"><strong>HASS Fellowship</strong> · Humanities, Arts, Architecture, and Social Sciences Fellowship, RPI, 2025–2026.</p>
-      <p class="award-note"><a href="https://www.case.rpi.edu/people-blog/yehongmi" target="_blank" rel="noopener noreferrer">Read the RPI profile ↗</a> · <a href="https://www.case.rpi.edu/researchprojects/mia-mi-research" target="_blank" rel="noopener noreferrer">View the CASE research page ↗</a></p>
-    </section>
-
-    <section class="section" id="publications">
-      <div class="section-header"><h2>Selected Publications</h2><p>Journal articles &amp; thesis work</p></div>
-      <ol class="publication-list">
-        <li><span class="publication-year">2026</span><div><div class="publication-title"><strong>PolyBrick 4.0: 3D Printed Modular Bricks with Programmable Living Yeast Matter for Formaldehyde Air Purification</strong></div><div class="publication-meta">Yehong Mi, Shuo Feng, Thanut Sakdanaraseth, Chi Zhang, Pengyu Chen, Jianing Han, Dong Oh Han, Sijin Li, Rong Yang, and Jenny E. Sabin · <em>3D Printing and Additive Manufacturing</em></div><div class="project-links"><a href="https://journals.sagepub.com/doi/10.1177/23297662261505123" target="_blank" rel="noopener noreferrer">Article ↗</a></div></div></li>
-        <li><span class="publication-year">2025</span><div><div class="publication-title"><strong>Knowledge Mapping for Advancement of Hemp-Lime Composite in the Construction Industry: A Systematic Literature Review (from 2004 to 2024)</strong></div><div class="publication-meta">Arta Yazdanseta and Yehong Mi · <em>Journal of Materials Science: Materials in Engineering</em>, 20, 115</div><div class="project-links"><a href="https://doi.org/10.1186/s40712-025-00334-4" target="_blank" rel="noopener noreferrer">Article ↗</a></div></div></li>
-        <li><span class="publication-year">2023</span><div><div class="publication-title"><strong>PolyBrick 4.0: Digital Design and Fabrication of Modular, Air-Purifying Bricks with Programmable Living Matter</strong></div><div class="publication-meta">Yehong Mi · M.S. thesis, Cornell University</div><div class="project-links"><a href="https://ecommons.cornell.edu/entities/publication/1421924d-5255-417e-b301-878ed65b8e6e" target="_blank" rel="noopener noreferrer">Thesis ↗</a></div></div></li>
-      </ol>
-    </section>
-
-    <section class="section" id="education">
-      <div class="section-header"><h2>Education</h2><p>Architecture to built ecologies</p></div>
-      <ul class="education-list">
-        <li><span class="degree">Ph.D. · Built Ecologies</span><span class="institution">Rensselaer Polytechnic Institute</span></li>
-        <li><span class="degree">M.S. · Matter Design Computation</span><span class="institution">Cornell University · now Design Tech</span></li>
-        <li><span class="degree">M.Arch II</span><span class="institution">Southern California Institute of Architecture (SCI-Arc)</span></li>
-        <li><span class="degree">Architecture</span><span class="institution">Nanjing University of Technology</span></li>
-      </ul>
-    </section>
-
-    <section class="section" id="contact">
-      <div class="section-header"><h2>Contact</h2></div>
-      <div class="contact-card">
-        <p><strong>Yehong (Mia) Mi</strong> · Ph.D. Student, Built Ecologies · Rensselaer Polytechnic Institute</p>
-        <p><a href="https://www.case.rpi.edu/people-blog/yehongmi" target="_blank" rel="noopener noreferrer">RPI profile</a> · <a href="https://scholar.google.com/scholar?hl=en&amp;q=Yehong+Mi+Rensselaer" target="_blank" rel="noopener noreferrer">Google Scholar</a> · <a href="https://orcid.org/0009-0007-0628-2431" target="_blank" rel="noopener noreferrer">ORCID</a></p>
-      </div>
-    </section>
-  </main>
+<aside class="profile" aria-label="Researcher profile">
+<img class="portrait" src="images/yehong-profile.webp" alt="Yehong Mi" width="184" height="184">
+<div class="profile-identity">
+<h2>Yehong Mi</h2>
+<p class="role">Ph.D. Student · Built Ecologies</p>
+<p class="affiliation">Rensselaer Polytechnic Institute<br>Center for Architecture Science and Ecology</p>
 </div>
-<footer class="footer"><div class="wrap"><span>Yehong (Mia) Mi · Built Ecologies, RPI</span><span><a href="#top">Back to top ↑</a></span></div></footer>
+<p class="interests">Architecture · Sustainable materials · Computational design · Climate-responsive design</p>
+<div class="profile-links">
+<a href="https://scholar.google.com/scholar?hl=en&amp;q=Yehong+Mi+Rensselaer" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+<a href="https://www.case.rpi.edu/people-blog/yehongmi" target="_blank" rel="noopener noreferrer">RPI profile</a>
+<a href="https://orcid.org/0009-0007-0628-2431" target="_blank" rel="noopener noreferrer">ORCID</a>
+<a href="#portfolio">Selected portfolio</a>
+</div>
+</aside>
+<main class="main" id="main">
+<section class="intro" id="about">
+<div class="vision-hero">
+<p class="eyebrow">Architecture · Materials · Built Ecologies</p>
+<h1>Designing with material systems</h1>
+<p class="vision-subtitle">Sustainable building materials and computational design for climate-responsive architecture</p>
+<p class="lead">My research connects material science, architectural design, and building performance. I investigate how bio-based materials can be characterized and integrated into building systems, combining experimental research, computational methods, and performance-driven design.</p>
+</div>
+<details class="research-background">
+<summary>Research background &amp; framework</summary>
+<div class="vision-context">
+<div class="context-block"><span class="context-label">01 / Material performance</span>
+<p class="agenda-intro">My doctoral research studies hemp–lime composites as tunable bio-based building materials. I examine relationships between material composition and thermal properties, and how those properties can inform building-envelope strategies.</p>
+</div>
+<div class="context-block"><span class="context-label">02 / Architectural design</span>
+<p class="agenda-intro">My work connects material formulation to building performance through experimental characterization, data-driven modeling, and performance-oriented design. Earlier projects explored digitally fabricated bio-integrated components and computational approaches to urban form and site interpretation.</p>
+</div>
+</div>
+</details>
+</section>
+<section class="section" id="news"><div class="section-header"><h2>News</h2><p>Updates &amp; milestones</p></div><ul class="news">
+<li><time datetime="2026">2026</time><p>The PolyBrick 4.0 research was published in <em>3D Printing and Additive Manufacturing</em>. <a href="https://journals.sagepub.com/doi/10.1177/23297662261505123">Read the article ↗</a></p></li>
+<li><time datetime="2025">2025</time><p>Published a systematic literature review on hemp–lime composites in <em>Journal of Materials Science: Materials in Engineering</em>. <a href="https://doi.org/10.1186/s40712-025-00334-4">Read the article ↗</a></p></li>
+<li><time datetime="2025">2025–2026</time><p>Humanities, Arts, Architecture, and Social Sciences (HASS) Fellowship, Rensselaer Polytechnic Institute.</p></li>
+</ul></section>
+<section class="section" id="research"><div class="section-header"><h2>Research</h2><p>Building materials, thermal performance &amp; digital fabrication</p></div>
+<div class="projects" id="research-projects">
+<article class="work" id="hemp-lime" data-topics="materials climate computation">
+<a class="media" href="https://www.case.rpi.edu/researchprojects/mia-mi-research" aria-label="Hemp-lime research at CASE"><img loading="lazy" decoding="async" src="images/hemp-lime.webp" alt="Hemp–lime composite research at the Center for Architecture Science and Ecology"></a>
+<div class="work-info"><p class="meta"><span class="tag progress">Ongoing Research</span> RPI · 2023–present</p><h3><a href="https://www.case.rpi.edu/researchprojects/mia-mi-research">Machine Learning–Guided Thermal Design of Hemp–Lime Composites</a></h3>
+<p class="authors">Yehong Mi · Arta Yazdanseta · Rensselaer Polytechnic Institute</p>
+<p class="desc">This project studies hemp–lime formulations and their thermal properties, using data-driven methods to guide material design and explore building-level performance.</p>
+<p class="contribution"><strong>Research focus:</strong> Bio-based materials · Thermal performance · Data-driven design</p>
+<div class="keywords" aria-label="Project keywords"><span class="keyword">Hemp–lime</span><span class="keyword">Machine learning</span><span class="keyword">Building performance</span></div>
+<div class="project-links"><a href="https://www.case.rpi.edu/researchprojects/mia-mi-research" title="CASE project page">Project</a><a href="https://doi.org/10.1186/s40712-025-00334-4" title="Related review article">Related paper</a></div></div></article>
+<article class="work" id="polybrick-4" data-topics="materials fabrication computation">
+<a class="media polybrick-media" href="https://journals.sagepub.com/doi/10.1177/23297662261505123" aria-label="PolyBrick 4.0 journal article"><img loading="lazy" decoding="async" src="images/polybrick-4.jpeg" alt="Porous ceramic PolyBrick prototypes developed for air purification" width="1152" height="1536"></a>
+<div class="work-info"><p class="meta"><span class="tag">Published</span> 3D Printing and Additive Manufacturing · 2026</p><h3><a href="https://journals.sagepub.com/doi/10.1177/23297662261505123">PolyBrick 4.0: 3D Printed Modular Bricks with Programmable Living Yeast Matter for Formaldehyde Air Purification</a></h3>
+<p class="authors">Yehong Mi, Shuo Feng, Thanut Sakdanaraseth, Chi Zhang, Pengyu Chen, Jianing Han, Dong Oh Han, Sijin Li, Rong Yang, Jenny E. Sabin</p>
+<p class="desc">PolyBrick 4.0 combines computational design, ceramic 3D printing, and programmable living materials to explore modular bio-integrated building components for indoor air purification.</p>
+<p class="contribution"><strong>Contribution:</strong> Computational Design · Material Research · Digital Fabrication</p>
+<div class="keywords" aria-label="Project keywords"><span class="keyword">Computational design</span><span class="keyword">Digital fabrication</span><span class="keyword">Living materials</span><span class="keyword">Biodesign</span></div>
+<div class="project-links"><a href="https://journals.sagepub.com/doi/10.1177/23297662261505123" title="Published journal article">Paper</a><a href="https://ecommons.cornell.edu/entities/publication/1421924d-5255-417e-b301-878ed65b8e6e" title="Cornell M.S. thesis">Thesis</a></div></div></article>
+</div>
+</section>
+<section class="section" id="portfolio"><div class="section-header"><h2>Selected Portfolio</h2><p>Academic projects in urban form, computation &amp; spatial design</p></div>
+<div class="projects">
+<article class="work" id="compression-city" data-topics="architecture computation">
+<a class="media" href="https://yehongmimimi.wixsite.com/mistyle/compression-city" target="_blank" rel="noopener noreferrer" aria-label="Compression City original project page"><img loading="lazy" decoding="async" src="images/compression-city-01.png" alt="Compression City project image"></a>
+<div class="work-info"><p class="meta"><span class="tag">Academic Group Project</span> Los Angeles · 2021</p><h3><a href="https://yehongmimimi.wixsite.com/mistyle/compression-city" target="_blank" rel="noopener noreferrer">Compression City</a></h3>
+<p class="desc">A proposal to inhabit the void spaces of downtown Los Angeles with a dense, building-scale city. The project used zoning maps, machine learning, algorithmic massing, and 3D-scanned models to explore a compressed urban program.</p>
+<p class="contribution"><strong>Focus:</strong> Urban density · Computational design · Architectural fabrication</p>
+<div class="keywords" aria-label="Project keywords"><span class="keyword">Urban design</span><span class="keyword">Machine learning</span><span class="keyword">3D scanning</span></div>
+<div class="project-links"><a href="https://yehongmimimi.wixsite.com/mistyle/compression-city" target="_blank" rel="noopener noreferrer" title="Original Compression City project">Project</a></div></div></article>
+<article class="work" id="after-image" data-topics="architecture computation">
+<a class="media" href="https://yehongmimimi.wixsite.com/mistyle/after-image" target="_blank" rel="noopener noreferrer" aria-label="After Image original project page"><img loading="lazy" decoding="async" src="images/after-image-01.jpg" alt="After Image architectural proposal in Chinatown"></a>
+<div class="work-info"><p class="meta"><span class="tag">Academic Group Project</span> Chinatown, Los Angeles · 2019</p><h3><a href="https://yehongmimimi.wixsite.com/mistyle/after-image" target="_blank" rel="noopener noreferrer">After Image</a></h3>
+<p class="desc">A scan-based reading of Chinatown that combines site textures, fragmented façades, and different resolutions in an architectural proposal for co-working and shared space.</p>
+<p class="contribution"><strong>Focus:</strong> 3D scanning · Spatial design · Facade studies</p>
+<div class="keywords" aria-label="Project keywords"><span class="keyword">Chinatown</span><span class="keyword">3D scanning</span><span class="keyword">Spatial design</span></div>
+<div class="project-links"><a href="https://yehongmimimi.wixsite.com/mistyle/after-image" target="_blank" rel="noopener noreferrer" title="Original After Image project">Project</a></div></div></article>
+</div></section>
+<section class="section" id="publications"><div class="section-header"><h2>Selected Publications</h2><p>Peer-reviewed articles &amp; thesis</p></div><ul class="news">
+<li><time datetime="2026">2026</time><p><strong>PolyBrick 4.0: 3D Printed Modular Bricks with Programmable Living Yeast Matter for Formaldehyde Air Purification.</strong> Yehong Mi, Shuo Feng, et al. <em>3D Printing and Additive Manufacturing.</em> <a href="https://journals.sagepub.com/doi/10.1177/23297662261505123">Paper ↗</a></p></li>
+<li><time datetime="2025">2025</time><p><strong>Knowledge Mapping for Advancement of Hemp-Lime Composite in the Construction Industry: A Systematic Literature Review (from 2004 to 2024).</strong> Arta Yazdanseta and Yehong Mi. <em>Journal of Materials Science: Materials in Engineering</em>, 20, 115. <a href="https://doi.org/10.1186/s40712-025-00334-4">Paper ↗</a></p></li>
+<li><time datetime="2023">2023</time><p><strong>PolyBrick 4.0: Digital Design and Fabrication of Modular, Air-Purifying Bricks with Programmable Living Matter.</strong> Yehong Mi. M.S. thesis, Cornell University. <a href="https://ecommons.cornell.edu/entities/publication/1421924d-5255-417e-b301-878ed65b8e6e">Thesis ↗</a></p></li>
+</ul></section>
+<section class="section" id="contact"><div class="section-header"><h2>Contact</h2></div><div class="contact-card"><p><strong>Yehong Mi</strong> · Ph.D. Student, Built Ecologies · Rensselaer Polytechnic Institute</p><p><a href="https://www.case.rpi.edu/people-blog/yehongmi">RPI profile</a> · <a href="https://scholar.google.com/scholar?hl=en&amp;q=Yehong+Mi+Rensselaer">Google Scholar</a> · <a href="https://orcid.org/0009-0007-0628-2431">ORCID</a></p></div></section>
+</main>
+</div>
+<footer class="footer"><div class="wrap"><span>Yehong Mi · Built Ecologies, RPI</span><span><a href="#top">Back to top ↑</a></span></div></footer>
 <script>
 (function(){
-  'use strict';
-  var menuButton=document.querySelector('.mobile-menu-toggle');
-  var siteHeader=document.querySelector('.site-header');
-  if(menuButton&&siteHeader){
-    menuButton.addEventListener('click',function(){
-      var expanded=menuButton.getAttribute('aria-expanded')==='true';
-      menuButton.setAttribute('aria-expanded',String(!expanded));
-      siteHeader.classList.toggle('menu-open',!expanded);
-    });
-    document.querySelectorAll('.topnav a').forEach(function(link){
-      link.addEventListener('click',function(){
-        menuButton.setAttribute('aria-expanded','false');
-        siteHeader.classList.remove('menu-open');
-      });
-    });
-  }
+const button=document.querySelector(".mobile-menu-toggle");
+const header=document.querySelector(".site-header");
+if(button&&header){button.addEventListener("click",()=>{const open=button.getAttribute("aria-expanded")==="true";button.setAttribute("aria-expanded",String(!open));header.classList.toggle("menu-open",!open)});
+document.querySelectorAll(".topnav a").forEach(link=>link.addEventListener("click",()=>{button.setAttribute("aria-expanded","false");header.classList.remove("menu-open")}))}
+const topic=document.querySelector("#research-topic"), projects=[...document.querySelectorAll("#research-projects .work")];
+if(topic){topic.addEventListener("change",()=>projects.forEach(card=>{card.hidden=topic.value!=="all"&&!card.dataset.topics.split(" ").includes(topic.value)}))}
 })();
 </script>
-</body>
-</html>
+</body></html>
