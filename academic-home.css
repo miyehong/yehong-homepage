@@ -4,7 +4,7 @@
 .home-page .site-header { box-shadow:none; }
 .home-page .layout { padding-top:42px; }
 .home-page .profile {
-  grid-template-columns:200px minmax(0,1fr);
+  grid-template-columns:218px minmax(0,1fr);
   grid-template-areas:"portrait identity" "portrait interests" "portrait links";
   column-gap:36px;
   padding-bottom:30px;
