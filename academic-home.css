@@ -4,13 +4,13 @@
 .home-page .site-header { box-shadow:none; }
 .home-page .layout { padding-top:42px; }
 .home-page .profile {
-  grid-template-columns:218px minmax(0,1fr);
+  grid-template-columns:250px minmax(0,1fr);
   grid-template-areas:"portrait identity" "portrait interests" "portrait links";
   column-gap:36px;
   padding-bottom:30px;
   margin-bottom:30px;
 }
-.home-page .profile .portrait { width:218px;height:218px;border-radius:8px; }
+.home-page .profile .portrait { width:250px;height:250px;border-radius:8px;object-fit:cover;object-position:center; }
 .home-page .profile h2 { font-size:2rem;letter-spacing:-.025em; }
 .home-page .profile .profile-links { display:flex;flex-wrap:wrap;gap:0 18px; }
 .home-page .profile-links a { min-height:40px;padding:6px 0;border:0;background:none;text-align:left; }
@@ -43,8 +43,8 @@
 @media(max-width:760px) {
   .home-page .wrap { width:calc(100% - 36px); }
   .home-page .layout { padding-top:26px; }
-  .home-page .profile { grid-template-columns:96px minmax(0,1fr);grid-template-areas:"portrait identity" "interests interests" "links links";column-gap:18px;padding-bottom:22px;margin-bottom:24px; }
-  .home-page .profile .portrait { width:96px;height:96px;border-radius:6px; }
+  .home-page .profile { grid-template-columns:112px minmax(0,1fr);grid-template-areas:"portrait identity" "interests interests" "links links";column-gap:18px;padding-bottom:22px;margin-bottom:24px; }
+  .home-page .profile .portrait { width:112px;height:112px;border-radius:6px; }
   .home-page .profile-identity h2 { white-space:normal;font-size:clamp(1.35rem,5.2vw,1.75rem); }
   .home-page .profile .profile-links { gap:0 17px;margin-top:8px; }
   .home-page .profile-links a { font-size:.79rem;min-height:44px; }
@@ -79,3 +79,48 @@
  .home-page .profile .portrait:hover{transform:scale(1.025);box-shadow:0 5px 16px rgba(20,30,35,.11)}
 }
 @media(prefers-reduced-motion:reduce){.home-page .profile .portrait{transition:none}}
+
+/* Keep every research and architecture thumbnail the same 16:9 size.
+   Technical figures show in full; photographs and renders focus on their subject. */
+.home-page #research .work,
+.home-page #portfolio .work { grid-template-columns:250px minmax(0,1fr);gap:28px; }
+.home-page #research .work .media,
+.home-page #portfolio .work .media {
+  display:block;width:100%;height:auto;max-height:none;aspect-ratio:16/9;
+  overflow:hidden;background:#fff;
+}
+.home-page #research .work .media img,
+.home-page #portfolio .work .media img {
+  display:block;width:100%;height:100%;object-fit:cover;object-position:center;
+}
+.home-page #research #hemp-lime .media img,
+.home-page #research #hemp-lime-review .media img { object-fit:contain; }
+.home-page #research #polybrick-4 .media img { object-position:center 52%; }
+.home-page #portfolio #compression-city .media img { object-position:center 48%; }
+.home-page #portfolio #ai-temple .media img { object-position:center 53%; }
+.home-page #portfolio #slice-it .media img { object-position:center 50%; }
+.home-page #portfolio #intangible .media img { object-position:center 52%; }
+.home-page #portfolio #after-image .media img { object-position:center 50%; }
+
+/* Show four recent updates first; older education and award milestones expand on demand. */
+.home-page #news .older-news { margin:2px 0 0; }
+.home-page #news .older-news summary {
+  display:list-item;list-style:disclosure-closed inside;min-height:42px;
+  padding:8px 0;color:var(--blue);font-size:.86rem;font-weight:600;cursor:pointer;
+}
+.home-page #news .older-news[open] summary { list-style:disclosure-open inside;margin-bottom:2px; }
+.home-page #news .older-news summary:hover { text-decoration:underline;text-underline-offset:4px; }
+.home-page #news .older-news summary:focus-visible { outline:2px solid var(--blue);outline-offset:3px; }
+@media(min-width:761px) and (max-width:1000px) {
+  .home-page #research .work,.home-page #portfolio .work { grid-template-columns:205px minmax(0,1fr);gap:24px; }
+  .home-page .profile { grid-template-columns:220px minmax(0,1fr);column-gap:28px; }
+  .home-page .profile .portrait { width:220px;height:220px; }
+}
+@media(max-width:760px) {
+  .home-page #research .work,.home-page #portfolio .work { grid-template-columns:minmax(0,1fr);gap:0; }
+  .home-page #research .work .media,.home-page #portfolio .work .media { width:100%;height:auto;aspect-ratio:16/9;margin:0 0 13px; }
+}
+@media(max-width:400px) {
+  .home-page .profile { grid-template-columns:96px minmax(0,1fr);column-gap:12px; }
+  .home-page .profile .portrait { width:96px;height:96px; }
+}
