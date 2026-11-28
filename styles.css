@@ -37,7 +37,7 @@ img{display:block;max-width:100%;height:auto}h1,h2,h3,p{margin:0}
 .intro p,.intro .lead{max-width:87ch;margin:0 0 10px;color:var(--body);font-size:1.015rem;line-height:1.64}
 .intro p:last-of-type{margin-bottom:0}.quicklinks{display:none}
 /* Visible headings instead of decorative dividers or magazine-like badges. */
-.section{margin-top:47px;scroll-margin-top:80px}
+.section{margin-top:36px;scroll-margin-top:80px}
 .section-header{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin:0 0 13px;padding:0;border:0}
 .section-header h2{font-size:2rem;line-height:1.2;letter-spacing:-.035em;font-weight:745}
 .section-header p{color:var(--muted);font-size:.84rem}
@@ -54,10 +54,10 @@ img{display:block;max-width:100%;height:auto}h1,h2,h3,p{margin:0}
 .older-news[open] summary{margin-bottom:4px}
 /* Publications: the same image-left, text-right treatment for every project. */
 .projects{display:grid;gap:0}
-.work{display:grid;grid-template-columns:260px minmax(0,1fr);gap:23px;align-items:start;padding:25px 0;border:0;border-bottom:1px solid #f0f1f1;border-radius:0;background:none;box-shadow:none;transform:none}
+.work{display:grid;grid-template-columns:260px minmax(0,1fr);gap:23px;align-items:start;padding:19px 0;border:0;border-bottom:1px solid #f0f1f1;border-radius:0;background:none;box-shadow:none;transform:none}
 .work:last-child{border:0}
 /* Give every project image and placeholder an identical frame, regardless of source proportions. */
-.media{display:block;width:100%;height:auto;aspect-ratio:16/9;overflow:hidden;border:0;border-radius:0;background:#f5f6f6;box-shadow:none}
+.media{display:block;width:100%;height:auto;aspect-ratio:16/9;overflow:hidden;border:0;border-radius:0;background:#fff;box-shadow:none}
 .media img{display:block;width:100%;height:100%;object-fit:cover;object-position:center center;transition:none}.media.photo img{object-fit:cover}
 .media:hover img{filter:none;transform:none}
 .media.empty{display:flex;align-items:center;justify-content:center;text-align:center;padding:18px;color:var(--muted);background:#f1f2f2;font-size:.99rem;font-weight:600}
@@ -141,7 +141,7 @@ body.agenda-page .agenda-main{padding:18px 0 85px}
 body.agenda-page .agenda-hero{padding:26px 0 33px;border-bottom:1px solid var(--line)}
 body.agenda-page .agenda-hero h1{max-width:20ch;font-size:clamp(2.05rem,4.2vw,2.85rem);line-height:1.18;letter-spacing:-.035em;margin-bottom:16px;text-wrap:balance}
 body.agenda-page .agenda-hero p{max-width:72ch;line-height:1.72}
-body.agenda-page .agenda-section{margin-top:47px;min-width:0}
+body.agenda-page .agenda-section{margin-top:36px;min-width:0}
 body.agenda-page .agenda-section h2{font-size:clamp(1.45rem,2.6vw,1.72rem);line-height:1.27;margin-bottom:16px}
 body.agenda-page .section-kicker{margin-bottom:8px!important}
 body.agenda-page .agenda-section>p{max-width:76ch;line-height:1.72;margin-bottom:14px}
@@ -244,3 +244,12 @@ body.agenda-page .agenda-footer{margin-top:0;border-top:1px solid var(--line);pa
 /* Keep the PolyBrick portrait legible in the landscape research list. */
 .work#polybrick-4 .polybrick-media{aspect-ratio:4/3;}
 .work#polybrick-4 .polybrick-media img{object-fit:cover;object-position:center 50%;}
+
+/* Compact teaching and mentorship section. */
+.teaching-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.teaching-list article{padding:13px 0;border-top:1px solid var(--line)}.teaching-list h3{font-size:1.04rem;margin:0 0 6px}.teaching-list p{font-size:.92rem;line-height:1.58;color:var(--body)}
+@media(max-width:760px){.teaching-list{grid-template-columns:1fr;gap:10px}.media{background:#fff;border:0;border-radius:0;box-shadow:none}.section{margin-top:31px}.work{padding:17px 0}}
+
+/* Preserve the full research figures and keep mobile image frames clean. */
+.work#hemp-lime .media,.work#hemp-lime-review .media{aspect-ratio:4/3;background:#fff}
+.work#hemp-lime .media img,.work#hemp-lime-review .media img{object-fit:contain}
+@media(max-width:760px){.media,.media img{border:0;border-radius:0;outline:0;box-shadow:none}.work#hemp-lime .media,.work#hemp-lime-review .media{aspect-ratio:4/3}}

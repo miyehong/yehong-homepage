@@ -60,3 +60,15 @@
   .home-page .work .keyword { font-size:.74rem;padding:0; }
   .home-page #research .filter-panel { gap:6px 10px; }
 }
+
+/* Use edge-to-edge thumbnails; the earlier refresh added gray frames on phones. */
+.home-page .work .media{border:0!important;border-radius:0!important;background:#fff!important;box-shadow:none!important}
+.home-page .work#hemp-lime .media,.home-page .work#hemp-lime-review .media{height:auto!important;max-height:none!important;aspect-ratio:4/3!important;background:#fff!important}
+.home-page .work#hemp-lime .media img,.home-page .work#hemp-lime-review .media img{object-fit:contain!important}
+.home-page .section{margin-top:31px}
+.home-page .work{padding:19px 0 21px}
+@media(max-width:760px){
+ .home-page .work{padding:17px 0 19px}
+ .home-page .work .media{margin-bottom:13px}
+ .home-page .section-header{margin-bottom:7px}
+}
