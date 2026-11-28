@@ -1,27 +1,20 @@
-# Yehong Mi — academic homepage
+# Yehong (Mia) Mi — academic homepage
 
-A responsive, static academic homepage for Yehong Mi, built as a single HTML page so it can be published directly with GitHub Pages.
+A static academic and architecture portfolio site for Yehong Mi, shaped for architecture and built-ecology audiences.
+
+The layout and styles are adapted directly from the source files in [Scaffolder666/homepage](https://github.com/Scaffolder666/homepage): `styles.css`, `homepage-refresh.css`, `compact-lab.css`, and `academic-home.css`. The PolyBrick project photograph is reused from that site.
 
 ## Publish with GitHub Pages
 
-1. Open the repository's **Settings → Pages**.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select **main** and **/(root)**, then save.
-
-GitHub Pages will serve the site at:
+This repository is configured to publish from the `main` branch at the repository root. The project URL is:
 
 `https://shuofeng666.github.io/yehong-homepage/`
 
-## Page sections
-
-- Research profile and education
-- PolyBrick 4.0 and hemp–lime research
-- Selected publications
-- Earlier architecture portfolio projects
-- External links to RPI, Cornell, Google Scholar, ORCID, and the original Wix portfolio
-
 ## Content and image sources
 
-The biography, research descriptions, publication metadata, and portfolio summaries were adapted from Yehong Mi's [RPI profile](https://www.case.rpi.edu/people-blog/yehongmi), [CASE research page](https://www.case.rpi.edu/researchprojects/mia-mi-research), [Cornell eCommons thesis record](https://ecommons.cornell.edu/entities/publication/1421924d-5255-417e-b301-878ed65b8e6e), and [original portfolio](https://yehongmimimi.wixsite.com/mistyle/home-1). The RPI and Wix images are loaded from their source sites.
+- Biography, research focus, and fellowship: [RPI profile](https://www.case.rpi.edu/people-blog/yehongmi)
+- Current hemp–lime work: [CASE research page](https://www.case.rpi.edu/researchprojects/mia-mi-research)
+- PolyBrick thesis: [Cornell eCommons](https://ecommons.cornell.edu/entities/publication/1421924d-5255-417e-b301-878ed65b8e6e)
+- Architecture portfolio images and project details: [original Wix portfolio](https://yehongmimimi.wixsite.com/mistyle/home-1). The project images continue to load from Wix's image CDN; their project links lead back to the original pages.
 
-No build step or dependencies are required.
+No build step or external dependencies are required.
